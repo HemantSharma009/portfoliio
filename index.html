@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Hemant Sharma | Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="hhs.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="logo">Hemant<span>Sharma</span></div>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle">
+        ☰
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero / Home Section -->
+  <section id="home" class="section hero">
+    <div class="hero-content">
+      <p class="hero-tagline">Hi, I'm</p>
+      <h1>Hemant Sharma</h1>
+      <h2>Frontend Developer | CSE Student</h2>
+      <p class="hero-text">
+        I am a B.Tech CSE student passionate about Web Development. I work with
+        HTML, CSS and JavaScript to build clean and responsive web pages.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#projects" class="btn primary-btn">View Projects</a>
+        <a href="#contact" class="btn secondary-btn">Contact Me</a>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <!-- Optional: Add your photo here -->
+      <div class="hero-avatar">
+        <span>H S</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <div class="section-heading">
+      <h2>About Me</h2>
+      <p>Who I am</p>
+    </div>
+
+    <div class="about-content">
+      <p>
+        I am a Computer Science Engineering student who loves building
+        user-friendly web interfaces. I started with basic HTML and CSS and
+        gradually learned JavaScript to make web pages interactive.
+      </p>
+      <p>
+        Currently I am improving my problem-solving skills and learning
+        modern web technologies to become a full-stack developer.
+      </p>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section alt-bg">
+    <div class="section-heading">
+      <h2>Skills</h2>
+      <p>What I work with</p>
+    </div>
+
+    <div class="skills-grid">
+      <div class="skill-card">
+        <h3>HTML</h3>
+        <p>Semantic, accessible and SEO-friendly structure for web pages.</p>
+      </div>
+      <div class="skill-card">
+        <h3>CSS</h3>
+        <p>Responsive layouts using Flexbox, basic animations and styling.</p>
+      </div>
+      <div class="skill-card">
+        <h3>JavaScript</h3>
+        <p>DOM manipulation, events and basic logic for interactive UI.</p>
+      </div>
+      <div class="skill-card">
+        <h3>Git & GitHub</h3>
+        <p>Version control and hosting projects for collaboration.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section">
+    <div class="section-heading">
+      <h2>Projects</h2>
+      <p>Things I've built</p>
+    </div>
+
+    <div class="projects-grid">
+      <div class="project-card">
+        <h3>Personal Portfolio Website</h3>
+        <p>
+          A responsive portfolio website built using HTML, CSS and JavaScript
+          to showcase my skills and projects.
+        </p>
+        <div class="project-links">
+          <!-- Add your GitHub repo link here -->
+          <a href="#" target="_blank">View Code</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <h3>To-Do List App</h3>
+        <p>
+          A simple JavaScript based to-do list app where users can add,
+          mark and delete daily tasks.
+        </p>
+        <div class="project-links">
+          <a href="#" target="_blank">View Code</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <h3>Landing Page Design</h3>
+        <p>
+          A clean landing page with responsive layout and modern UI made using
+          only HTML and CSS.
+        </p>
+        <div class="project-links">
+          <a href="#" target="_blank">View Code</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section alt-bg">
+    <div class="section-heading">
+      <h2>Contact</h2>
+      <p>Let's connect</p>
+    </div>
+
+    <div class="contact-wrapper">
+      <div class="contact-info">
+        <p>
+          If you want to discuss opportunities, projects or internships, feel
+          free to reach out to me.
+        </p>
+        <ul>
+          <li><strong>Email:</strong> yourmail@example.com</li>
+          <li><strong>Phone:</strong> +91-XXXXXXXXXX</li>
+          <li><strong>Location:</strong> Chandigarh, India</li>
+        </ul>
+      </div>
+
+      <form class="contact-form" onsubmit="handleFormSubmit(event)">
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea rows="4" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn primary-btn">Send Message</button>
+        <p class="form-status" id="formStatus"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2025 Hemant Sharma. All Rights Reserved.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
